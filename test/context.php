@@ -1,6 +1,7 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 
 $context = new \Bxx\Context;
+
 $context->setAliases ([
         'lang'=>'\Bxx\Context\Language', 
         'language'=>'lang',
