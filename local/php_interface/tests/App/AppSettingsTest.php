@@ -1,6 +1,8 @@
 <?php
 use PHPUnit\Framework\Attributes\DataProvider;
 
+require_once __DIR__.'/../Bxx/support/BxxTestEnvironment.php';
+
 /**
  * Class AppSettingsTest
  */
@@ -56,6 +58,8 @@ class AppSettingsTest extends \PHPUnit\Framework\TestCase
 
     public function testIO (): void
     {
+        BxxTestEnvironment::requireWritableStand();
+
         $refOptionsInfo = \App\Settings::getOptionsInfo();
         // Текущие значения
         $refOptions = \App\Settings::getOptions();
