@@ -28,3 +28,6 @@
 [submodule ".agents/skills"]
 	path = .agents/skills
 	url = https://github.com/Suntechnic/skills.git
+[submodule "local/modules/x.immcp"]
+	path = local/modules/x.immcp
+	url = git@github.com:Suntechnic/xImMCP.git
