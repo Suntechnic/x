@@ -2,7 +2,7 @@
 return array (
         'routing' => [
                 'value' => [
-                        'config' => ['web.php','api.php'],
+                        'config' => ['web.php','api.php', 'x.php'],
                     ]
             ],
         // Абсолютный путь к логам; пустое значение использует /local/.logs/ в webroot.
