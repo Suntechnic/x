@@ -31,3 +31,6 @@
 [submodule "local/modules/x.immcp"]
 	path = local/modules/x.immcp
 	url = git@github.com:Suntechnic/xImMCP.git
+[submodule "local/modules/x.mcp"]
+	path = local/modules/x.mcp
+	url = git@github.com:Suntechnic/xMCP.git
