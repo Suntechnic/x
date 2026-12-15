@@ -37,3 +37,6 @@
 [submodule "local/modules/x.ordersmcp"]
 	path = local/modules/x.ordersmcp
 	url = git@github.com:Suntechnic/xOrdersMCP.git
+[submodule "local/modules/x.mdm"]
+	path = local/modules/x.mdm
+	url = git@github.com:Suntechnic/xMDM.git
