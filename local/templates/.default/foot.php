@@ -1,5 +1,5 @@
 <?php
-$ss = \Bxx\Stringstorage::getInstance();
+if (!isset($ss)) return;
 \Kint\Kint::dump(SITE_SERVER_NAME);
 $Title = $ss->getStringVal('title');
 $Description = $ss->getStringVal('description');

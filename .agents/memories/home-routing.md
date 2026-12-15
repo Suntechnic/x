@@ -1,0 +1,1 @@
+Для `/` нужен корневой `index.php`, передающий управление `bitrix/routing_index.php`: `.htaccess` исключает существующие каталоги из rewrite. Содержимое главной находится в `local/pages/index.php`, маршрут `home` — в `local/routes/web.php`. На тестовой установке нет HL-блока `Stringstorage`, поэтому шаблон `general` использует базовую разметку без элементов магазина.
